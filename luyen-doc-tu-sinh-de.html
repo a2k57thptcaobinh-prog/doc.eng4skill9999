@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện đọc tiếng Anh – Đề tự sinh vô hạn | ENG4SKILLS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14355A;--ink:#102A43;--muted:#4A5F75;--blue:#2A7BBE;--blue-d:#1F68A3;--sky:#E4F2FA;--sky2:#CBE7F6;--green:#3A8B3C;--green-d:#2B7A2E;--leaf:#E7F3E4;--orange:#F08A24;--orange-d:#B45A07;--cream:#FFF4E6;--red:#B3261E;--redbg:#FDECEA;--line:#D9E4EE;--r:18px;--fs:17px}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#F4F9FC;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,select,input{font-family:inherit}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+.hd{position:relative;overflow:hidden;background:linear-gradient(180deg,#D3EAF7,#EAF5FB 70%,#F4F9FC)}
+.hd .wrap{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding-top:22px;padding-bottom:96px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 6px 18px rgba(20,53,90,.18);display:grid;place-items:center}
+.logo svg{width:36px;height:36px}
+.brand small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--green-d)}
+.brand h1{margin:0;font-size:clamp(22px,3.4vw,32px);line-height:1.15;color:var(--navy);font-weight:800}
+.home{margin-left:auto;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:12px;background:#fff;border:2px solid var(--navy);color:var(--navy);font-weight:700;font-size:14px}
+.home:hover{background:var(--navy);color:#fff}
+.hd svg.mt{position:absolute;left:0;right:0;bottom:0;width:100%;height:110px;z-index:1}
+.lead{flex:1 1 100%;margin:0;color:var(--muted);max-width:800px;font-size:16px}
+
+main{margin-top:-64px;position:relative;z-index:5;padding-bottom:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:0 12px 30px rgba(20,53,90,.08)}
+.ctl{padding:20px 22px;display:flex;flex-direction:column;gap:14px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.lab{flex:0 0 74px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-d)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:42px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--navy);font-weight:700;font-size:14px;cursor:pointer;transition:all .15s}
+.seg button:hover{border-color:var(--blue)}
+.seg button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.grid{display:flex;flex-wrap:wrap;gap:20px;margin-top:20px;align-items:flex-start}
+.left{flex:2 1 560px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.right{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:20px}
+
+.player{padding:26px 28px;position:relative;overflow:hidden}
+.player::after{content:"";position:absolute;right:-50px;top:-50px;width:150px;height:150px;border-radius:50%;background:var(--sky);opacity:.8;pointer-events:none}
+.badges{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.badge{font-size:12.5px;font-weight:800;padding:5px 12px;border-radius:999px;background:var(--cream);color:var(--orange-d);border:1px solid #F6D3A8}
+.badge.b2{background:var(--sky);color:var(--blue-d);border-color:var(--sky2)}
+.badge.b3{background:var(--leaf);color:var(--green-d);border-color:#CFE6CB}
+.pt{position:relative;z-index:1;margin:0 0 4px;font-size:clamp(20px,2.6vw,26px);line-height:1.3;color:var(--navy);font-weight:800}
+.pv{position:relative;z-index:1;margin:0 0 14px;color:var(--muted);font-size:14.5px}
+.tools{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:16px;padding:10px 14px;border-radius:14px;background:#F4F9FC;border:1px solid var(--line)}
+.tools .tm{font-weight:800;color:var(--navy);font-size:18px;font-variant-numeric:tabular-nums;min-width:120px}
+.tools .tm small{font-size:12px;font-weight:600;color:var(--muted);display:block;line-height:1.2}
+.mini{min-height:40px;padding:0 14px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-weight:700;font-size:13.5px;cursor:pointer}
+.mini:hover{background:var(--navy);color:#fff}
+.tools .sp{flex:1}
+.rd{position:relative;z-index:1}
+.rd p{margin:0 0 12px;padding:10px 14px 10px 46px;position:relative;border-left:4px solid transparent;border-radius:12px;font-size:var(--fs);line-height:1.8}
+.rd p i{position:absolute;left:10px;top:12px;width:26px;height:26px;border-radius:50%;background:var(--sky);color:var(--blue-d);font-style:normal;font-weight:800;font-size:13px;display:grid;place-items:center}
+.rd p.dl{padding-top:8px;padding-bottom:8px;margin-bottom:8px}
+.rd p.dl strong{color:var(--blue-d)}
+.rd p.dl.s1{background:#F7FAFD}
+.rd p.dl.s1 strong{color:var(--orange-d)}
+.rd p.dl.s1 i{background:var(--cream);color:var(--orange-d)}
+.rd p.hl{background:var(--leaf);border-left-color:var(--green)}
+
+.qs{padding:24px 28px}
+.qs h3,.side h3{margin:0 0 14px;font-size:18px;color:var(--navy);font-weight:800}
+fieldset{border:0;margin:0 0 22px;padding:0;min-width:0}
+legend{padding:0;margin-bottom:8px;font-weight:700;font-size:16px;color:var(--ink)}
+legend b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;margin-right:8px}
+legend .tag{display:inline-block;margin-left:8px;font-size:11.5px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--cream);color:var(--orange-d);border:1px solid #F6D3A8;vertical-align:middle}
+.op{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 14px;margin-bottom:8px;border:2px solid var(--line);border-radius:14px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s}
+.op:hover{border-color:var(--blue)}
+.op input{width:20px;height:20px;accent-color:var(--navy);flex:0 0 auto}
+.op span.k{font-weight:800;color:var(--blue-d);flex:0 0 18px}
+.op.sel{border-color:var(--navy);background:var(--sky)}
+.op.ok{border-color:var(--green);background:var(--leaf)}
+.op.bad{border-color:var(--red);background:var(--redbg)}
+.fb{margin:2px 0 0;padding:10px 14px;border-radius:12px;font-size:14px;background:#F4F9FC;border:1px dashed var(--sky2)}
+.fb.good{background:var(--leaf);border-color:#CFE6CB;color:#25492A}
+.fb.no{background:var(--redbg);border-color:#F3C5C1;color:#6E1612}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;font-weight:700;font-size:15px;border:2px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover:not(:disabled){transform:translateY(-2px)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.pri{background:var(--orange);color:var(--navy);box-shadow:0 8px 20px rgba(240,138,36,.35)}
+.btn.sec{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn.sec:hover:not(:disabled){background:var(--navy);color:#fff}
+.btn.gr{background:var(--green);color:#fff}
+.score{display:none;margin-bottom:18px;padding:16px 20px;border-radius:16px;background:var(--navy);color:#fff}
+.score b{font-size:30px;margin-right:8px}
+
+.side{padding:22px}
+.codeb b{font-size:18px;color:var(--navy);letter-spacing:.06em;background:var(--sky);padding:4px 12px;border-radius:8px;display:inline-block}
+.codeb .row2{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.codeb input{min-height:42px;flex:1 1 130px;min-width:0;padding:0 12px;border:2px solid var(--line);border-radius:10px;font-size:14px;text-transform:uppercase}
+.msg{display:block;margin-top:8px;font-size:13px;color:var(--orange-d);font-weight:600}
+.tips{margin:0;padding-left:20px;font-size:14.5px;color:var(--muted)}
+.tips li{margin-bottom:6px}
+.log{font-size:14.5px;color:var(--muted)}
+.log b{color:var(--navy)}
+.lvl{margin:0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.lvl li{margin-bottom:8px}
+.lvl b{color:var(--navy)}
+.note{margin-top:20px;padding:16px 20px;border-radius:14px;background:#fff;border:1px dashed var(--sky2);font-size:14px;color:var(--muted)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:13.5px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:560px){.lab{flex:1 1 100%}.player,.qs{padding:22px 18px}.rd p{padding-left:42px}}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 12c-4-3-10-4-17-3v26c7-1 13 0 17 3 4-3 10-4 17-3V9c-7-1-13 0-17 3z" fill="#2A7BBE"/><path d="M24 12v26" stroke="#fff" stroke-width="2.5"/><path d="M12 17c3 0 6 .5 9 2M12 23c3 0 6 .5 9 2M27 19c3-1.500 6-2 9-2M27 25c3-1.500 6-2 9-2" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      </div>
+      <div><small>ENG4SKILLS · CAO BẰNG</small><h1>Luyện đọc – Đề tự sinh vô hạn</h1></div>
+    </div>
+    <a class="home" href="https://sites.google.com/view/tinganhtondintotalenglish/nghe-listening" target="_blank" rel="noopener">Trang chủ</a>
+    <p class="lead">Chọn cấp độ và dạng bài, bấm “Tạo đề mới”. Mỗi đề là một đoạn hội thoại đầy đủ (lên kế hoạch đi chơi, đặt phòng khách sạn, chọn quà) hoặc một bài giới thiệu về một địa điểm (bảo tàng, vườn thú cứu hộ, thư viện, vườn thực vật), kèm câu hỏi trắc nghiệm có đáp án tự khớp với nội dung. Cấp độ càng cao, bài càng dài, chi tiết càng nhiều và câu hỏi càng khó.</p>
+  </div>
+  <svg class="mt" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 70 L150 20 L260 62 L400 10 L540 70 L700 30 L860 74 L1000 24 L1160 70 L1300 26 L1440 62 V110 H0Z" fill="#BFE0C5" opacity=".8"/>
+    <path d="M0 92 L180 52 L330 86 L520 44 L700 92 L900 56 L1100 92 L1300 60 L1440 86 V110 H0Z" fill="#6DB174"/>
+    <path d="M0 106 L240 84 L520 104 L800 88 L1100 106 L1440 90 V110 H0Z" fill="#F4F9FC"/>
+  </svg>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="card ctl" aria-label="Chọn kiểu đề">
+    <div class="row"><span class="lab">Cấp độ</span>
+      <div class="seg" id="segLevel">
+        <button data-v="1" aria-pressed="true">Lớp 10 · Cơ bản</button>
+        <button data-v="2" aria-pressed="false">Lớp 11 · Trung cấp</button>
+        <button data-v="3" aria-pressed="false">Lớp 12 · Nâng cao</button>
+      </div></div>
+    <div class="row"><span class="lab">Dạng bài</span>
+      <div class="seg" id="segType">
+        <button data-v="M" aria-pressed="true">Ngẫu nhiên</button>
+        <button data-v="D" aria-pressed="false">Hội thoại</button>
+        <button data-v="I" aria-pressed="false">Tư liệu giới thiệu</button>
+      </div></div>
+  </section>
+
+  <div class="grid">
+    <div class="left">
+      <section class="card player" aria-label="Bài đọc">
+        <div class="badges" id="badges"></div>
+        <h2 class="pt" id="pt"></h2>
+        <p class="pv" id="pv"></p>
+        <div class="tools">
+          <div class="tm"><small>Thời gian gợi ý còn lại</small><span id="tmr">--:--</span></div>
+          <button class="mini" id="bTmr">Tạm dừng</button>
+          <span class="sp"></span>
+          <button class="mini" id="bFm" aria-label="Giảm cỡ chữ">A−</button>
+          <button class="mini" id="bFp" aria-label="Tăng cỡ chữ">A+</button>
+        </div>
+        <div class="rd" id="rd"></div>
+      </section>
+
+      <section class="card qs" aria-label="Câu hỏi">
+        <h3>Câu hỏi</h3>
+        <div class="score" id="score" role="status"></div>
+        <form id="form" onsubmit="return false"></form>
+        <div class="acts">
+          <button class="btn gr" id="bSubmit">Nộp bài</button>
+          <button class="btn pri" id="bNew">Tạo đề mới</button>
+          <button class="btn sec" id="bPrev">Đề trước</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="right">
+      <section class="card side codeb">
+        <h3>Mã đề</h3>
+        <b id="codeV">—</b>
+        <div class="row2"><button class="mini" id="bCopyCode">Sao chép mã</button></div>
+        <div class="row2"><input id="codeIn" placeholder="Nhập mã, vd 2D-1A2B3C" maxlength="14" autocomplete="off" aria-label="Nhập mã đề"><button class="mini" id="bOpen">Mở đề</button></div>
+        <span class="msg" id="codeMsg" role="status"></span>
+      </section>
+      <section class="card side">
+        <h3>Ba cấp độ</h3>
+        <ul class="lvl">
+          <li><b>Lớp 10:</b> bài khoảng 100–140 từ, 6 câu, 3 lựa chọn; hỏi thông tin chi tiết (nơi chốn, giờ, giá tiền…).</li>
+          <li><b>Lớp 11:</b> bài khoảng 160–260 từ, 8 câu, 4 lựa chọn; thêm từ vựng trong ngữ cảnh, câu NOT, tính toán đơn giản, từ quy chiếu.</li>
+          <li><b>Lớp 12:</b> bài khoảng 230–400 từ, 10 câu, 4 lựa chọn; hội thoại có đổi ý, giảm giá, đổi giờ; bài giới thiệu có vấn đề và kế hoạch tương lai; câu suy luận và tính toán nhiều bước.</li>
+        </ul>
+      </section>
+      <section class="card side">
+        <h3>Mẹo đọc hiệu quả</h3>
+        <ul class="tips">
+          <li>Đọc lướt tiêu đề và câu hỏi trước để biết cần tìm gì.</li>
+          <li>Gạch chân tên riêng, con số, ngày giờ khi đọc.</li>
+          <li>Chú ý từ nối chỉ sự đối lập: <i>however, but, although</i>.</li>
+          <li>Câu hỏi từ vựng: đọc cả câu chứa từ đó rồi mới chọn nghĩa.</li>
+          <li>Với hội thoại, chú ý khi người nói đổi ý (<i>but, instead, sold out</i>): đáp án thường nằm ở lựa chọn cuối cùng.</li>
+          <li>Sau khi nộp bài, xem phần được tô xanh để hiểu vì sao đáp án đúng.</li>
+        </ul>
+      </section>
+      <section class="card side">
+        <h3>Kết quả buổi luyện</h3>
+        <div class="log" id="log">Chưa có bài nào được nộp.</div>
+      </section>
+    </div>
+  </div>
+
+  <p class="note"><b>Lưu ý:</b> tên người, địa điểm, số liệu trong các bài đọc được tạo ngẫu nhiên để luyện kỹ năng, không phải thông tin thật. Phím <b>N</b> = tạo đề mới. Mã đề giúp bạn gửi cùng một đề cho bạn bè.</p>
+</div>
+</main>
+<footer>Sản phẩm học tập của Nhóm khởi nghiệp 10A2 – Trường THPT Cao Bình · © 2026 – English Reading Practice</footer>
+
+<script>
+(function(){
+"use strict";
+
+/* ===================== TIỆN ÍCH SINH ĐỀ ===================== */
+function rngFrom(seed){var a=seed>>>0;return function(){a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296;};}
+function pick(r,a){return a[Math.floor(r()*a.length)];}
+function shuffle(r,a){var b=a.slice();for(var i=b.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var t=b[i];b[i]=b[j];b[j]=t;}return b;}
+function uniq(a){var s={},o=[];a.forEach(function(x){if(!s[x]){s[x]=1;o.push(x);}});return o;}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
+function capAll(a){return a.map(cap);}
+function fmtT(m){m=((m%1440)+1440)%1440;var h=Math.floor(m/60),mi=m%60,ap=h<12?"a.m.":"p.m.";var h12=h%12||12;return h12+":"+(mi<10?"0":"")+mi+" "+ap;}
+function rt(r,hours){return pick(r,hours)*60+pick(r,[0,15,30,45]);}
+function timePool(m){return [-90,-60,-45,-30,-15,15,30,45,60,90].map(function(d){return fmtT(m+d);});}
+function fmtK(n){return (n*1000).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",")+" dong";}
+function around(v,steps){return steps.map(function(d){return v+d;}).filter(function(x){return x>0;});}
+function ctx(unit){var c={ps:[],qs:[],unit:unit||"paragraph"};
+  c.P=function(t,sp){c.ps.push({t:t,sp:sp||null});return c.ps.length-1;};
+  c.Q=function(q,ans,pool,ev,tag){c.qs.push({q:q,ans:ans,pool:pool,ev:(ev==null?[]:[].concat(ev)),tag:tag||"Chi tiết"});};
+  return c;}
+
+var DAYS=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+var NF=["Lan","Mai","Linh","Hoa","Anna","Emma","Sarah"],NM=["Nam","Minh","Tuan","Huy","Tom","David","Peter"],ALLN=NF.concat(NM);
+
+/* từ vựng dùng trong hội thoại (mỗi tình huống một bộ) */
+var VOC_TRIP=[
+ ["exhausted","very tired","I was exhausted after last week's exams, so I really need a relaxing trip."],
+ ["affordable","not expensive","I'm glad the tickets are affordable for students."],
+ ["spectacular","very impressive","I've heard that the view there is spectacular."],
+ ["crowded","full of people","It might be crowded at weekends, so let's leave early."],
+ ["reliable","can be trusted","The travel company is reliable and always on time."]
+];
+var VOC_HOTEL=[
+ ["peaceful","calm and quiet","I'd like a peaceful place after a busy week."],
+ ["affordable","not expensive","I hope the price is affordable for a student like me."],
+ ["spectacular","very impressive","I've read that the view from your hotel is spectacular."],
+ ["convenient","easy and suitable","The location is very convenient for me."],
+ ["reliable","can be trusted","Your hotel looks reliable, with many good reviews online."]
+];
+var VOC_GIFT=[
+ ["thoughtful","showing care for others","I want to give something thoughtful, not just something expensive."],
+ ["affordable","not expensive","I need something affordable because I'm a student."],
+ ["practical","useful in real life","Everyone likes practical presents they can use every day."],
+ ["delighted","very happy","I'm sure the whole family will be delighted with it."],
+ ["generous","happy to give to others","The shop owner is generous and gives a free gift box to every customer."]
+];
+/* từ vựng dùng trong bài giới thiệu */
+var VOCI=[
+ ["impressive","causing admiration","The result is impressive, and many visitors come back several times."],
+ ["enormous","very large","The site is enormous and takes about three hours to walk around."],
+ ["renovate","repair and improve","In recent years, the city has decided to renovate the main building."],
+ ["attract","bring in","Its free events attract thousands of young people each year."],
+ ["rare","not common","Many items here are rare and cannot be seen anywhere else in the region."],
+ ["ambitious","wanting to achieve a lot","The management has ambitious plans for the next ten years."]
+];
+function vocabQ(c,list,v,ev){
+  c.Q("The word “"+v[0]+"” in "+c.unit+" "+(ev+1)+" is closest in meaning to:",v[1],list.map(function(x){return x[1];}),ev,"Từ vựng");
+}
+function notQ(c,ans,yes,ev){
+  c.Q("Which of the following is NOT mentioned in the "+(c.unit==="line"?"conversation":"text")+"?",ans,yes,ev,"NOT");
+}
+
+/* ===================== HỘI THOẠI 1: LÊN KẾ HOẠCH ĐI CHƠI ===================== */
+var DEST=["Da Lat","Hue","Sa Pa","Ha Long Bay","Hoi An","Nha Trang","Phu Quoc"];
+var ACT=["visit the old town","swim at the beach","climb a small mountain","ride bikes along the river","take photos at the lake","try the local food","take a boat trip"];
+var WB=[["cold and foggy","a warm jacket"],["rainy","a raincoat"],["hot and sunny","sun cream and a hat"],["windy","a light jacket"]];
+var REASONS=["a dentist appointment","a family dinner","an English test","football practice"];
+var TRN=["Bus","Train","Coach","Minibus"];
+function dTrip(r,lv,c){
+  var nm=shuffle(r,ALLN),A=nm[0],B=nm[1];
+  var dest=pick(r,DEST),ac=shuffle(r,ACT),a1=ac[0],a2=ac[1],a3=ac[2];
+  var wb=pick(r,WB),friends=pick(r,[2,3,4]),total=friends+2,place=pick(r,["lake","market","beach","bus station"]);
+  var d1=pick(r,["Friday","Saturday"]),rs=pick(r,REASONS);
+  var food=pick(r,[150,200,250,300]),busP=pick(r,[120,150,180]),trP=pick(r,[200,220,250,280]);
+  var vs=shuffle(r,VOC_TRIP),v1=vs[0],v2=vs[1];
+  var P=function(s,t){return c.P(t,s);};
+  var t=rt(r,[5,6,7]),tr,price,day,e={};
+  if(lv<3){
+    var T=pick(r,[["Bus",busP],["Coach",busP+30],["Train",trP],["Minibus",busP+50]]);tr=T[0];price=T[1];day=d1;
+    P(A,"Hi "+B+", are you free this weekend? I'd like to visit "+dest+". My cousin told me it's a lovely place, and I've wanted to go there for a long time.");
+    P(B,"That sounds great! I've never been there before. How shall we get there?");
+    e.T=P(A,"We can go by "+tr.toLowerCase()+". The ticket costs "+fmtK(price)+" each.");
+    P(B,"That's fine. What time does it leave?");
+    e.D=P(A,"It leaves at "+fmtT(t)+" on "+day+".");
+    if(lv===2){
+      P(B,"Is anyone else coming with us?");
+      e.P=P(A,friends+" of our classmates are coming, so there will be "+total+" of us.");
+      P(B,"How long will we stay there?");
+      e.S=P(A,"Two days and one night. We have booked a small guesthouse near the "+place+".");
+      e.V=P(B,v1[2]+" What's the weather like there?");
+      e.W=P(A,"It's usually "+wb[0]+" at this time of year.");
+    }
+    if(lv===2){P(B,"How much money should I bring for food?");e.F=P(A,"About "+fmtK(food)+" for the whole day should be enough.");}
+    P(B,"Then what should I bring?");
+    e.B=P(A,"Bring "+wb[1]+". And don't forget your camera!");
+    P(B,"Great. What shall we do when we arrive?");
+    e.A=P(A,"I'd like to "+a1+". After that, we can "+a2+".");
+    P(B,"Perfect. I'll ask my parents for permission tonight. See you at the station then!");
+  } else {
+    tr="Bus";price=busP;day="Sunday";
+    P(A,"Hi "+B+", are you free this weekend? I'd like to visit "+dest+" on "+d1+".");
+    e.R=P(B,"Oh, that sounds wonderful! But I can't go on "+d1+" because I have "+rs+". Could we go on Sunday instead?");
+    P(A,"Let me think... Yes, Sunday is fine. How about taking the train? It costs "+fmtK(trP)+" each.");
+    P(B,"That's a bit expensive for me. Is there anything cheaper?");
+    e.X=P(A,"Let me check the website... Oh no, the train tickets for Sunday are sold out anyway. But there is a bus at "+fmtT(t)+", and it costs only "+fmtK(busP)+" each.");
+    P(B,"The bus is much better, then. Who else is coming?");
+    e.P=P(A,friends+" of our classmates are coming, so there will be "+total+" of us.");
+    P(B,"Good. "+v1[2]+" What's the weather like there?");
+    e.V=1;e.V=c.ps.length-1;
+    e.W=P(A,"It's usually "+wb[0]+" at this time of year, so please bring "+wb[1]+".");
+    P(B,"I'll remember that. How much money should I bring for food?");
+    e.F=P(A,"About "+fmtK(food)+" for the whole day should be enough.");
+    P(B,"That's reasonable. Where will we sleep?");
+    e.S=P(A,"We have booked a small guesthouse near the "+place+" for one night. "+v2[2]);
+    e.V2=e.S;
+    P(B,"What shall we do when we arrive?");
+    e.A=P(A,"I'd like to "+a1+", then "+a2+", and finally "+a3+". Everyone will pay me for the tickets on the day, so please bring the exact money.");
+    e.M=P(B,"Wonderful! I can't wait. Let's meet at the station at "+fmtT(t-30)+", half an hour before the bus leaves.");
+    P(A,"Perfect. See you on Sunday!");
+  }
+  c.Q("Where do the speakers plan to go?",dest,DEST,0);
+  c.Q("How will they travel?",tr,TRN,lv<3?e.T:e.X);
+  c.Q("How much is one ticket?",fmtK(price),[120,150,180,200,220,250,280,300].map(fmtK),lv<3?e.T:e.X);
+  c.Q("What time does the "+tr.toLowerCase()+" leave?",fmtT(t),timePool(t),lv<3?e.D:e.X);
+  c.Q("On which day will they travel?",day,["Friday","Saturday","Sunday","Monday"],lv<3?e.D:e.R);
+  c.Q("What would "+A+" like to do first when they arrive?",cap(a1),capAll(ACT),e.A);
+  c.Q("What does "+A+" ask "+B+" to bring?",cap(wb[1]),capAll(WB.map(function(x){return x[1];})),lv<3?e.B:e.W);
+  if(lv>=2){
+    c.Q("How many people will go altogether?",total+" people",[3,4,5,6,7,8].map(function(x){return x+" people";}),e.P);
+    c.Q("What is the weather usually like there?",cap(wb[0]),capAll(WB.map(function(x){return x[0];})),e.W);
+    c.Q("Where will they stay?","In a guesthouse near the "+place,["lake","market","beach","bus station"].map(function(x){return "In a guesthouse near the "+x;}),e.S);
+    vocabQ(c,VOC_TRIP,v1,e.V);
+    c.Q("How much money does "+A+" suggest bringing for food?",fmtK(food),[150,200,250,300,350].map(fmtK),e.F);
+    c.Q("How much will the group pay altogether for the tickets if everyone buys one?",fmtK(price*total),[price*(total-1),price*friends,price*(total+1),price*(total+2)].map(fmtK),[e.P,lv<3?e.T:e.X],"Tính toán");
+    notQ(c,pick(r,["The price of the guesthouse","The name of the bus company","The age of the travellers"]),["The ticket price","The time of departure","The number of people"],[]);
+  }
+  if(lv===3){
+    vocabQ(c,VOC_TRIP,v2,e.V2);
+    c.Q("Why can't "+B+" go on "+d1+"?","Because "+B+" has "+rs+".",REASONS.map(function(x){return "Because "+B+" has "+x+".";}),e.R);
+    c.Q("Why do they choose the bus instead of the train?","The train tickets are sold out and the bus is cheaper.",["The train is too slow for a short trip.","The bus has more comfortable seats.","The train does not go to "+dest+"."],e.X,"Suy luận");
+    c.Q("What time will they meet at the station?",fmtT(t-30),timePool(t-30),[e.X,e.M],"Tính toán");
+    c.Q("What can we infer about "+B+"?","B is careful about money.".replace("B",B),[B+" has already visited "+dest+".",B+" does not like travelling with friends.",B+" wants to go by train."],e.X,"Suy luận");
+  }
+  c.Q("What are the speakers mainly doing?","Planning a trip together",["Complaining about a hotel","Buying tickets at a station","Talking about their homework"],[],"Ý chính");
+  return {title:"Hội thoại: lên kế hoạch cho chuyến đi",head:"Dialogue: Planning a Weekend Trip",kind:"D"};
+}
+
+/* ===================== HỘI THOẠI 2: ĐẶT PHÒNG KHÁCH SẠN ===================== */
+var ROOMS=[["single room",400],["twin room",500],["double room",600],["family room",900]];
+var LOC=["next to the central post office","opposite the railway station","behind the main market","beside the city park"];
+var HOTELS=["Sunrise Hotel","Lakeside Hotel","Golden Palm Hotel","Blue Bay Hotel"];
+var PAY=["by credit card","in cash","by bank transfer","with a mobile app"];
+var DIST=["5 minutes' walk","10 minutes' walk","15 minutes' walk","20 minutes' walk"];
+function dHotel(r,lv,c){
+  var G=pick(r,ALLN),hotel=pick(r,HOTELS),rm=pick(r,ROOMS),room=rm[0],base=rm[1];
+  var nights=pick(r,[2,3,4,5]),day=pick(r,DAYS),ci=pick(r,[12,13,14])*60;
+  var b1=pick(r,[6,7])*60+pick(r,[0,30]),b2=b1+pick(r,[150,180,210]);
+  var pay=pick(r,PAY),dist=pick(r,DIST),extra=pick(r,[100,150,200]),floor=pick(r,["second","third","fifth","seventh"]);
+  var cd=pick(r,DAYS),vs=shuffle(r,VOC_HOTEL),v1=vs[0],v2=vs[1],loc=pick(r,LOC);
+  var P=function(s,t){return c.P(t,s);};
+  var R="Receptionist",Gs="Guest",e={};
+  var price=base,brk=fmtT(b1)+" to "+fmtT(b2);
+  P(R,"Good afternoon, "+hotel+". How can I help you?");
+  if(lv<3){
+    e.R=P(Gs,"Hello. I'd like to book a "+room+", please.");
+    P(R,"Certainly. May I ask how many nights you would like to stay?");
+    e.N=P(Gs,nights+" nights, starting from "+day+". I'm visiting the city for a short holiday.");
+    e.P=P(R,"Wonderful, the weather is lovely at that time of year. The price is "+fmtK(base)+" per night.");
+    if(lv===2){e.V=P(Gs,v1[2]+" Is breakfast included?");}else{P(Gs,"OK. Is breakfast included?");}
+    e.B=P(R,"Yes, it is served from "+brk+".");
+    if(lv===2){
+      P(Gs,"How far is the hotel from the beach?");
+      e.D=P(R,"It's only "+dist+" from the beach.");
+      P(Gs,"And how can I pay?");
+      e.Pay=P(R,"You can pay "+pay+" when you check out.");
+    }
+    P(Gs,"Could you tell me where the hotel is?");
+    e.L=P(R,"We are on Lake Road, right in the city centre, "+loc+".");
+    P(Gs,"What time can I check in?");
+    e.C=P(R,"You can check in from "+fmtT(ci)+".");
+    e.G=P(Gs,"Thank you. My name is "+G+".");
+    P(R,"Thank you, "+G+". If you need a taxi from the airport, just call us and we will arrange it. We look forward to seeing you.");
+  } else {
+    price=base+extra;
+    e.R=P(Gs,"Hello. I'd like to book a "+room+", please. I need a quiet one because I have to work in the evenings.");
+    P(R,"Certainly. May I ask how many nights you would like to stay?");
+    e.N=P(Gs,nights+" nights, starting from "+day+". I'm visiting the city for a short holiday.");
+    e.P=P(R,"Wonderful. Our standard "+room+" costs "+fmtK(base)+" per night, but those rooms face the street and can be noisy.");
+    P(Gs,"That might be a problem. Do you have anything quieter?");
+    e.Q=P(R,"Yes, we have rooms at the back of the hotel on the "+floor+" floor. They cost "+fmtK(extra)+" more per night, but they are much more peaceful.");
+    e.V=P(Gs,"I'll take one of those. "+v1[2]+" Is breakfast included?");
+    e.B=P(R,"Yes, it is served from "+brk+".");
+    P(Gs,"How do I pay?");
+    e.Dep=P(R,"We need the first night as a deposit. You can pay the rest "+pay+" when you check out.");
+    P(Gs,"What if I have to change my plans?");
+    e.Can=P(R,"You can cancel free of charge until noon on "+cd+".");
+    e.V2=P(Gs,"That's good to know. "+v2[2]+" Could you tell me where the hotel is?");
+    e.L=P(R,"We are on Lake Road, right in the city centre, "+loc+".");
+    P(Gs,"What time can I check in?");
+    e.C=P(R,"You can check in from "+fmtT(ci)+". If you arrive earlier, you can leave your luggage with us.");
+    e.G=P(Gs,"Thank you. My name is "+G+".");
+    P(R,"Thank you, "+G+". If you need a taxi from the airport, just call us and we will arrange it. We look forward to seeing you.");
+  }
+  var combos=[];[360,390,420].forEach(function(a){[540,570,600].forEach(function(b){combos.push(fmtT(a)+" to "+fmtT(b));});});
+  c.Q("What kind of room does the guest want to book?",cap(room),capAll(ROOMS.map(function(x){return x[0];})),e.R);
+  c.Q("How many nights will the guest stay?",nights+" nights",[2,3,4,5,6].map(function(x){return x+" nights";}),e.N);
+  c.Q("What day will the guest arrive?",day,DAYS,e.N);
+  c.Q("What is the price of the room per night?",fmtK(price),lv<3?[400,600,900,500,700].map(fmtK):[base,extra,base+2*extra,base+extra+100,price+50].map(fmtK),lv<3?e.P:e.Q);
+  c.Q("When is breakfast served?",brk,combos,e.B);
+  c.Q("What time can the guest check in?",fmtT(ci),timePool(ci),e.C);
+  c.Q("What is the guest's name?",G,ALLN,e.G);
+  c.Q("Where is the hotel?",cap(loc),capAll(LOC),e.L);
+  if(lv>=2){
+    if(lv===2){
+      c.Q("How far is the hotel from the beach?",cap(dist),capAll(DIST),e.D);
+      c.Q("How will the guest pay?",cap(pay)+", at check-out",PAY.map(function(x){return cap(x)+", at check-out";}),e.Pay);
+    }
+    vocabQ(c,VOC_HOTEL,v1,e.V);
+    c.Q("How much will the guest pay for the room in total?",fmtK(price*nights),lv<3?[price*(nights-1),price*(nights+1),price*nights+100,price*nights-100].map(fmtK):[base*nights,price*(nights+1),price*(nights-1),price*nights+extra].map(fmtK),[e.N,lv<3?e.P:e.Q],"Tính toán");
+    notQ(c,pick(r,["The price of breakfast","The name of the manager","The size of the room"]),["The check-in time","The payment method","The breakfast hours"],[]);
+  }
+  if(lv===3){
+    vocabQ(c,VOC_HOTEL,v2,e.V2);
+    c.Q("On which floor is the quiet room?",cap(floor)+" floor",["Second","Third","Fifth","Seventh"].map(function(x){return x+" floor";}),e.Q);
+    c.Q("What does the hotel ask for as a deposit?","The first night",["Half of the total price","The last night","Nothing at all"],e.Dep);
+    c.Q("Until when can the guest cancel for free?","Noon on "+cd,DAYS.map(function(x){return "Noon on "+x;}),e.Can);
+    c.Q("Why does the guest choose the more expensive room?","Because it is quieter",["Because it has a better view of the sea","Because breakfast is free in it","Because it is closer to the beach"],[e.R,e.Q],"Suy luận");
+    c.Q("What can we infer about the guest?","The guest values quiet more than saving money.",["The guest has a very small budget.","The guest dislikes the hotel's food.","The guest is a local resident."],[e.R,e.Q],"Suy luận");
+  }
+  c.Q("What is the conversation mainly about?","A guest is booking a hotel room",["A guest is complaining about the food","A guest is looking for a lost bag","A guest is leaving a hotel"],[],"Ý chính");
+  return {title:"Hội thoại: đặt phòng khách sạn",head:"Dialogue: Booking a Hotel Room",kind:"D"};
+}
+
+/* ===================== HỘI THOẠI 3: CHỌN QUÀ SINH NHẬT ===================== */
+var GIFTS=[["gardening","a flower pot set",250,"Our balcony is full of flowers because of it."],["reading","a novel",150,"There are books on every shelf in our house."],["cooking","an apron and a cookbook",350,"Dinner on Sunday is always a special event at our house."],["music","a pair of headphones",450,"There is always some music playing at home."],["travel","a travel bag",300,"Every summer we visit a new province."]];
+var PERSONS=["mum","dad","grandmother","older sister","best friend"];
+var MEETP=["the school gate","the bus stop","the shopping centre entrance","the library"];
+function dGift(r,lv,c){
+  var nm=shuffle(r,ALLN),A=nm[0],B=nm[1],per=pick(r,PERSONS),g=pick(r,GIFTS),hobby=g[0],gift=g[1],p=g[2];
+  var day=pick(r,DAYS),t=rt(r,[14,15,16]),place=pick(r,MEETP),wrap=pick(r,[10,15,20]),card=pick(r,[10,15,20]);
+  var vs=shuffle(r,VOC_GIFT),v1=vs[0],v2=vs[1],d=pick(r,[20,30,50]),dayEnd=pick(r,DAYS);
+  var pt=rt(r,[18,19]),budget=lv<3?p+pick(r,[50,100]):p-20,sale=p*(100-d)/100,saving=p*d/100;
+  var P=function(s,t){return c.P(t,s);},e={};
+  e.Day=P(A,"Hi "+B+", can you help me? It's my "+per+"'s birthday on "+day+".");
+  P(B,"Of course. What does your "+per+" like?");
+  e.H=P(A,"My "+per+" loves "+hobby+". "+g[3]);
+  e.G=P(B,"That's lovely! Then how about "+gift+"? I saw one in the shop near the school.");
+  P(A,"That sounds perfect. How much is it?");
+  e.P=P(B,"It costs "+fmtK(p)+".");
+  if(lv<3){
+    e.Bud=P(A,"My budget is "+fmtK(budget)+", so that's fine.");
+    if(lv===2){
+      e.W=P(B,"Gift wrapping there is only "+fmtK(wrap)+" extra.");
+      e.V=P(A,"Great! "+v1[2]);
+      P(B,"Do you want to buy a birthday card too?");
+      e.Card=P(A,"Yes, how much are the cards?");
+      P(B,"They cost "+fmtK(card)+" each.");
+      e.Card=c.ps.length-1;
+    }
+    if(lv===2){P(B,"By the way, where will you celebrate?");
+      e.Pa=P(A,"The whole family will come to our house at "+fmtT(pt)+" for dinner and a cake.");
+      P(B,"That sounds like fun! Maybe I can help you decorate the room.");
+      P(A,"That would be wonderful, thank you!");}
+    P(B,"Shall we go this afternoon? The shop is only five minutes from school.");
+    e.T=P(A,"Yes, let's meet at "+fmtT(t)+" at "+place+".");
+    P(B,"OK. I hope your "+per+" will love it. See you there!");
+  } else {
+    e.Bud=P(A,"Oh no. My budget is only "+fmtK(budget)+", so it's too expensive.");
+    e.Disc=P(B,"Wait! This week the shop has a "+d+" percent discount on everything, until "+dayEnd+".");
+    e.V=P(A,"Really? Then it will be cheaper. "+v1[2]);
+    e.W=P(B,"Gift wrapping is only "+fmtK(wrap)+" extra, and a birthday card costs "+fmtK(card)+".");
+    e.Card=e.W;
+    P(B,"By the way, where will you celebrate?");
+    e.Pa=P(A,"The whole family will come to our house at "+fmtT(pt)+" for dinner and a cake.");
+    P(B,"That sounds like fun! Maybe I can help you decorate the room.");
+    P(A,"That would be wonderful, thank you!");
+    e.V2=P(A,"I'll take the gift, the wrapping and a card, please. "+v2[2]);
+    e.T=P(B,"Good. Shall we go together? Let's meet at "+fmtT(t)+" at "+place+".");
+    P(A,"See you then, and thank you so much for your help!");
+  }
+  c.Q("Whose birthday is it?",A+"'s "+per,PERSONS.map(function(x){return A+"'s "+x;}),e.Day);
+  c.Q("When is the birthday?",day,DAYS,e.Day);
+  c.Q("What does the birthday person love?",cap(hobby),capAll(GIFTS.map(function(x){return x[0];})),e.H);
+  c.Q("What gift does "+B+" suggest?",cap(gift),capAll(GIFTS.map(function(x){return x[1];})),e.G);
+  c.Q("How much does the gift cost before any discount?",fmtK(p),[150,200,250,300,350,450].map(fmtK),e.P);
+  c.Q("What time will they meet?",fmtT(t),timePool(t),e.T);
+  c.Q("Where will they meet?",cap(place),capAll(MEETP),e.T);
+  if(lv>=2){
+    c.Q("What time will the birthday dinner start?",fmtT(pt),timePool(pt),e.Pa);
+    vocabQ(c,VOC_GIFT,v1,e.V);
+    c.Q("How much does gift wrapping cost?",fmtK(wrap),[10,15,20,25,30].map(fmtK),e.W);
+    c.Q("How much does a card cost?",fmtK(card),[10,15,20,25,30].map(fmtK),e.Card);
+    notQ(c,pick(r,["The shop's address","The name of the gift shop","The colour of the gift"]),["The price of the gift","The meeting time","The person's hobby"],[]);
+  }
+  if(lv===2){
+    c.Q("How much will they pay for the gift, the wrapping and one card?",fmtK(p+wrap+card),[p+wrap,p+card,p+wrap+card+10,p+wrap+card-10,p+wrap+card+20].map(fmtK),[e.P,e.W,e.Card],"Tính toán");
+  }
+  if(lv===3){
+    vocabQ(c,VOC_GIFT,v2,e.V2);
+    c.Q("How much is the budget?",fmtK(budget),[p,budget,budget+30,budget-30,budget+50].map(fmtK),e.Bud);
+    c.Q("Until when does the discount last?",dayEnd,DAYS,e.Disc);
+    c.Q("What is the price of the gift after the "+d+" percent discount?",fmtK(sale),[p,budget,saving,p+20].map(fmtK),[e.P,e.Disc],"Tính toán");
+    c.Q("How much money does the discount save?",fmtK(saving),[d,sale,p,budget-sale+1].map(fmtK),[e.P,e.Disc],"Tính toán");
+    c.Q("How much will they pay in total for the gift, wrapping and one card?",fmtK(sale+wrap+card),[sale+wrap,sale+card,p+wrap+card,sale+wrap+card+10,sale+wrap+card-10].map(fmtK),[e.P,e.Disc,e.W],"Tính toán");
+    c.Q("What can we infer about "+A+"?",A+" is careful with money.",[A+" has already bought the gift.",A+" does not know what the person likes.",A+" thinks the gift is too cheap."],[e.Bud,e.Disc],"Suy luận");
+  }
+  c.Q("What are the speakers mainly doing?","Choosing a birthday present",["Planning a holiday","Booking a table at a restaurant","Looking for a lost phone"],[],"Ý chính");
+  return {title:"Hội thoại: chọn quà sinh nhật",head:"Dialogue: Choosing a Birthday Present",kind:"D"};
+}
+
+/* ===================== TƯ LIỆU GIỚI THIỆU MỘT ĐỊA ĐIỂM ===================== */
+var TOWNS=["Cao Bang","Lang Son","Hue","Can Tho","Da Nang","Vinh","Buon Ma Thuot"];
+var OLDS=["an old railway station","a closed factory","an empty market","a former army camp"];
+var FUNDS=["the city government","a local company","a group of parents","a foreign charity"];
+var ALTS=["repairing local roads","building a new school","improving the health clinic","planting more trees"];
+var VEN=[
+ {kind:"science museum",adj:["Sunrise","Discovery","Starlight","Pioneer"],suf:"Science Museum",aud:"children and families",
+  feats:["a planetarium","a robot gallery","a dinosaur hall","a water science lab","a space exploration room","an electricity show","a weather station","a 3D cinema"],
+  why:"local children had no place to see science in action",fac:["a café","a gift shop","a free cloakroom","a quiet rest area"],
+  rule:"visitors may not touch the exhibits in the history hall",chal:"the building is too small for the number of visitors",future:"a new wing"},
+ {kind:"wildlife rescue park",adj:["Greenhill","Riverside","Forest Edge","Bamboo Valley"],suf:"Wildlife Park",aud:"school groups and tourists",
+  feats:["a monkey house","a bird walk","a turtle pond","a night zoo","a petting corner","a butterfly tunnel","a reptile house","a deer meadow"],
+  why:"injured wild animals in the region had nowhere to be treated",fac:["a picnic area","a small shop","a children's playground","a first-aid room"],
+  rule:"visitors may not feed the animals",chal:"the number of rescued animals is growing faster than the space available",future:"a second animal hospital"},
+ {kind:"public library",adj:["Central","Riverside","Lotus","Harmony"],suf:"Public Library",aud:"students and retired people",
+  feats:["a children's reading room","a music archive","a free computer lab","a silent study floor","a local history collection","an e-book corner","a language lab","a small theatre"],
+  why:"students had no quiet place to study near their homes",fac:["a coffee corner","a photocopy service","a free Wi-Fi zone","a lost-and-found desk"],
+  rule:"silence is required on the upper floors",chal:"there are not enough seats during exam season",future:"a three-storey extension"},
+ {kind:"botanical garden",adj:["Evergreen","Lotus Lake","Hillside","Jasmine"],suf:"Botanical Garden",aud:"families and photographers",
+  feats:["a rose garden","a cactus house","a bamboo forest","a medicinal herb corner","a butterfly dome","an orchid house","a lotus pond","a tropical fruit orchard"],
+  why:"the city had almost no green space for families to relax",fac:["a tea house","a souvenir stall","a shaded rest area","a plant shop"],
+  rule:"visitors must stay on the marked paths",chal:"the glass houses are getting old and expensive to repair",future:"a set of new glass houses"}
+];
+function gInfo(r,lv,c){
+  var V=pick(r,VEN),town=pick(r,TOWNS),nm=pick(r,V.adj)+" "+V.suf,K=V.kind;
+  var yr=pick(r,[1998,2003,2008,2012,2015,2018]),vis=pick(r,[40,60,80,120,150]);
+  var fs=shuffle(r,V.feats),f1=fs[0],f2=fs[1],f3=fs[2],f4=fs[3],f5=fs[4];
+  var o=pick(r,[7,8,9]),cl=pick(r,[16,17,18,19]),dd=shuffle(r,DAYS),closed=dd[0],freed=dd[1];
+  var A=pick(r,[40,60,80,100]),C=A/2;
+  var vs=shuffle(r,VOCI),v1=vs[0],v2=vs[1],tour=pick(r,["hour","two hours","thirty minutes"]);
+  var p0=c.P(nm+" is a "+K+" in "+town+". It opened in "+yr+" and now welcomes about "+vis+",000 visitors every year, most of them "+V.aud+". The idea came from local people, and it is now one of the best-known places in the province.");
+  var p1=c.P("Inside, visitors can see "+f1+", "+f2+" and "+f3+". According to the staff, "+f1+" is the most popular area, while "+f4+" is the newest addition. Guided tours in English and Vietnamese start every "+tour+".");
+  var p2=c.P("The "+K+" is open from "+fmtT(o*60)+" to "+fmtT(cl*60)+" every day except "+closed+". Tickets cost "+fmtK(A)+" for adults and "+fmtK(C)+" for children. Students can enter for free on "+freed+", and children under five do not need a ticket.");
+  var p3,p4,p5,p6,old,fund,emp,bt,fac,bk,cost,fy,alt,tb;
+  if(lv>=2){
+    old=pick(r,OLDS);fund=pick(r,FUNDS);emp=pick(r,[5,8,10,12]);bt=pick(r,[2,3,4]);bk=pick(r,[3,5,7,14]);
+    fac=shuffle(r,V.fac);
+    p3=c.P("The project began because "+V.why+". Before the "+K+" was built, the land held "+old+". It had been empty for more than "+emp+" years. "+cap(fund)+" paid for most of the project, and the building work took "+bt+" years to complete. Many local people also gave money, and some volunteered to paint walls and plant trees. "+v1[2]);
+    p4=c.P("Visitors will also find "+fac[0]+" and "+fac[1]+". Please note that "+V.rule+". Large school groups should book at least "+bk+" days in advance, and teachers can ask the office for a free information pack.");
+  }
+  if(lv===3){
+    cost=pick(r,[10,15,20,30,40]);fy=yr+pick(r,[12,14,16]);alt=pick(r,ALTS);tb=o+pick(r,[1,2]);
+    p5=c.P("However, the "+K+" faces a problem: "+V.chal+". To solve it, the management plans to build "+V.future+" by "+fy+", which will cost about "+cost+" billion dong. "+v2[2]+" Some residents support the plan, but others think the money should be spent on "+alt+". The council will decide in the spring, and public meetings will be held in every district before then.");
+    p6=c.P("If you want to avoid the crowds, the best time to visit is on weekday mornings. It is also worth arriving before "+fmtT(tb*60)+", because the most popular areas fill up quickly after that. Staff also recommend bringing a bottle of water and wearing comfortable shoes, because the paths are long.");
+  }
+  var otherOf=function(key){return VEN.map(function(x){return x[key];});};
+  c.Q("In which town is the "+K+"?",town,TOWNS,p0);
+  c.Q("When did it open?",String(yr),[1998,2003,2008,2012,2015,2018,2020].map(String),p0);
+  c.Q("About how many visitors does it welcome every year?",vis+",000 visitors",[40,60,80,120,150,200].map(function(x){return x+",000 visitors";}),p0);
+  c.Q("Which area is the most popular?",cap(f1),capAll([f1,f2,f3,f4,f5,fs[5]]),p1);
+  c.Q("Which area is the newest?",cap(f4),capAll([f1,f2,f3,f4,f5,fs[5]]),p1);
+  c.Q("How often do the guided tours start?","Every "+tour,["Every hour","Every two hours","Every thirty minutes","Only at weekends"],p1);
+  c.Q("What time does it close?",fmtT(cl*60),[16,17,18,19,20].map(function(x){return fmtT(x*60);}),p2);
+  c.Q("On which day is it closed?",closed,DAYS,p2);
+  c.Q("How much is an adult ticket?",fmtK(A),[40,60,80,100,120].map(fmtK),p2);
+  c.Q("How much is a child ticket?",fmtK(C),[20,30,40,50,60].map(fmtK),p2);
+  c.Q("On which day can students enter for free?",freed,DAYS,p2);
+  if(lv>=2){
+    c.Q("Why was the "+K+" built?",cap(V.why)+".",otherOf("why").map(function(x){return cap(x)+".";}),p3);
+    c.Q("Who paid for most of the project?",cap(fund),capAll(FUNDS),p3);
+    c.Q("How long did the building work take?",bt+" years",[2,3,4,5,6].map(function(x){return x+" years";}),p3);
+    c.Q("The word “It” in the 3rd sentence of paragraph 4 refers to:",cap(old),OLDS.map(cap).concat(["The "+K]),p3,"Quy chiếu");
+    c.Q("Which of the following can visitors find there?",cap(fac[0]),capAll(VEN.filter(function(x){return x!==V;}).map(function(x){return x.fac[0];})),p4);
+    c.Q("Which rule is mentioned in the text?",cap(V.rule)+".",otherOf("rule").map(function(x){return cap(x)+".";}),p4);
+    c.Q("How many days in advance should large school groups book?","At least "+bk+" days",[3,5,7,14,10].map(function(x){return "At least "+x+" days";}),p4);
+    vocabQ(c,VOCI,v1,p3);
+    c.Q("In which year did the building work start?",String(yr-bt),around(yr,[-bt-2,-bt-1,-bt+1,-1,1]).map(String),[p0,p3],"Tính toán");
+    notQ(c,cap(f5),capAll([f1,f2,f3,f4]),p1);
+  }
+  c.Q("How much will a family of two adults and two children pay for tickets on a normal day?",fmtK(2*A+2*C),[A+C,2*A+C,2*A+3*C,4*A].map(fmtK),p2,"Tính toán");
+  if(lv===3){
+    c.Q("What problem does the "+K+" face?",cap(V.chal)+".",otherOf("chal").map(function(x){return cap(x)+".";}),p5);
+    c.Q("What does the management plan to build?",cap(V.future),capAll(otherOf("future")),p5);
+    c.Q("How much will the plan cost?",cost+" billion dong",[10,15,20,30,40,50].map(function(x){return x+" billion dong";}),p5);
+    c.Q("What do some residents think the money should be spent on?",cap(alt),capAll(ALTS),p5);
+    c.Q("What is the best time to visit to avoid the crowds?","Weekday mornings",["Weekend afternoons","Public holidays","Friday evenings"],p6);
+    c.Q("The visitors are advised to arrive before:",fmtT(tb*60),timePool(tb*60),p6);
+    vocabQ(c,VOCI,v2,p5);
+    c.Q("How do the local residents feel about the plan?","They are divided.",["All of them support it.","All of them oppose it.","They have not heard about it."],p5,"Suy luận");
+    c.Q("What can we infer about the "+K+"?","It is popular and sometimes too crowded.",["It is rarely visited by local people.","It is free for everyone at all times.","It has just opened this year."],[p5,p6],"Suy luận");
+  }
+  c.Q("What is the main purpose of the text?","To introduce a place and give practical information",["To advertise a product for sale","To tell a personal story","To explain a science experiment"],[],"Ý chính");
+  return {title:"Tư liệu giới thiệu một địa điểm",head:nm,kind:"I"};
+}
+
+var SC={D:[dTrip,dHotel,dGift],I:[gInfo]};
+var TYPES="DI";
+var LV=[null,
+ {n:"Lớp 10 · Cơ bản",nq:6,opts:3,time:8,hard:0},
+ {n:"Lớp 11 · Trung cấp",nq:8,opts:4,time:13,hard:0.4},
+ {n:"Lớp 12 · Nâng cao",nq:10,opts:4,time:20,hard:0.6}];
+var HARD={"NOT":1,"Từ vựng":1,"Suy luận":1,"Tính toán":1,"Diễn đạt lại":1,"Quy chiếu":1};
+
+function generate(level,type,seed){
+  var r=rngFrom(seed),cfg=LV[level];
+  var fn=pick(r,SC[type]),c=ctx(type==="D"?"line":"paragraph"),meta=fn(r,level,c);
+  function key(q){return q.ev.length?Math.min.apply(null,q.ev):99;}
+  var all=shuffle(r,c.qs),hard=all.filter(function(q){return HARD[q.tag];}),easy=all.filter(function(q){return !HARD[q.tag];});
+  var hq=Math.min(hard.length,Math.ceil(cfg.nq*cfg.hard));
+  var chosen=hard.slice(0,hq);
+  var need=cfg.nq-chosen.length;chosen=chosen.concat(easy.slice(0,need));
+  if(chosen.length<cfg.nq)chosen=chosen.concat(hard.slice(hq,hq+(cfg.nq-chosen.length)));
+  var qs=chosen.sort(function(a,b){return key(a)-key(b);}).map(function(q){
+    var others=shuffle(r,uniq(q.pool).filter(function(x){return x!==q.ans;})).slice(0,cfg.opts-1);
+    var opts=shuffle(r,others.concat([q.ans]));
+    return {q:q.q,opts:opts,ans:opts.indexOf(q.ans),ev:q.ev,tag:q.tag};
+  });
+  var words=c.ps.map(function(p){return p.t;}).join(" ").split(/\s+/).length;
+  return {level:level,type:type,seed:seed,code:level+type+"-"+seed.toString(36).toUpperCase(),title:meta.title,head:meta.head,
+          ps:c.ps,unit:c.unit,words:words,qs:qs};
+}
+
+/* ===================== GIAO DIỆN ===================== */
+var $=function(id){return document.getElementById(id);};
+function h(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+var S={level:1,typeSel:"M",cur:null,hist:[],submitted:false,log:[],fs:17};
+var LET="ABCD";
+var TLAB={D:"Hội thoại",I:"Tư liệu giới thiệu"};
+var ULAB={line:"lượt lời",paragraph:"đoạn"};
+
+function newExam(){
+  var seed=Math.floor(Math.random()*1e9)+1,t=S.typeSel;
+  if(t==="M") t=TYPES.charAt(seed%TYPES.length);
+  if(S.cur) S.hist.push(S.cur.code);
+  show(generate(S.level,t,seed));
+}
+function parseCode(c){
+  var m=/^([123])([DI])-([0-9A-Z]{1,8})$/.exec((c||"").trim().toUpperCase());
+  if(!m)return null; var seed=parseInt(m[3],36); if(!(seed>0))return null;
+  return generate(+m[1],m[2],seed);
+}
+
+var tmr=null,left=0,paused=false;
+function paintT(){var m=Math.floor(left/60),s=left%60;$("tmr").textContent=(m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
+function stopTimer(){if(tmr){clearInterval(tmr);tmr=null;}}
+function startTimer(){
+  stopTimer(); paused=false; $("bTmr").textContent="Tạm dừng"; $("bTmr").disabled=false;
+  left=LV[S.cur.level].time*60; paintT();
+  tmr=setInterval(function(){ if(paused)return; left--; paintT(); if(left<=0){stopTimer();$("tmr").textContent="Hết giờ gợi ý";$("bTmr").disabled=true;} },1000);
+}
+$("bTmr").addEventListener("click",function(){
+  if(!tmr)return; paused=!paused; $("bTmr").textContent=paused?"Tiếp tục":"Tạm dừng";
+});
+function setFs(v){S.fs=Math.max(14,Math.min(24,v));document.documentElement.style.setProperty("--fs",S.fs+"px");}
+$("bFp").addEventListener("click",function(){setFs(S.fs+1);});
+$("bFm").addEventListener("click",function(){setFs(S.fs-1);});
+
+function show(o){
+  S.cur=o; S.submitted=false; S.level=o.level;
+  var b=$("badges"); b.textContent="";
+  b.appendChild(h("span","badge",TLAB[o.type])); b.appendChild(h("span","badge b2",LV[o.level].n)); b.appendChild(h("span","badge b3","≈ "+o.words+" từ"));
+  $("pt").textContent=o.head; $("pv").textContent=o.title+" · "+o.qs.length+" câu hỏi · "+LV[o.level].time+" phút gợi ý";
+  $("codeV").textContent=o.code; $("codeMsg").textContent="";
+  $("score").style.display="none";
+  var rd=$("rd"); rd.textContent="";
+  var first=o.ps[0].sp;
+  o.ps.forEach(function(x,i){
+    var p=h("p",x.sp?(x.sp===first?"dl s0":"dl s1"):""); p.id="pp"+i;
+    p.appendChild(h("i",null,String(i+1)));
+    if(x.sp){p.appendChild(h("strong",null,x.sp+": "));}
+    p.appendChild(document.createTextNode(x.t)); rd.appendChild(p);
+  });
+  var f=$("form"); f.textContent="";
+  o.qs.forEach(function(q,i){
+    var fs=h("fieldset"); var lg=h("legend"); lg.appendChild(h("b",null,String(i+1))); lg.appendChild(document.createTextNode(q.q)); lg.appendChild(h("span","tag",q.tag)); fs.appendChild(lg);
+    q.opts.forEach(function(t,j){
+      var lb=h("label","op"), inp=document.createElement("input"); inp.type="radio"; inp.name="q"+i; inp.value=String(j);
+      inp.addEventListener("change",function(){fs.querySelectorAll(".op").forEach(function(x){x.classList.remove("sel");});lb.classList.add("sel");});
+      lb.appendChild(inp); lb.appendChild(h("span","k",LET.charAt(j))); lb.appendChild(h("span",null,t)); fs.appendChild(lb);
+    });
+    var fb=h("div","fb"); fb.style.display="none"; fb.id="fb"+i; fs.appendChild(fb);
+    f.appendChild(fs);
+  });
+  $("bSubmit").disabled=false; $("bPrev").disabled=S.hist.length===0;
+  startTimer();
+}
+
+function setSeg(id,val){$(id).querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")===val?"true":"false");});}
+function bindSeg(id,fn){var bs=$(id).querySelectorAll("button");bs.forEach(function(b){b.addEventListener("click",function(){bs.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});fn(b.getAttribute("data-v"));});});}
+bindSeg("segLevel",function(v){S.level=+v;newExam();});
+bindSeg("segType",function(v){S.typeSel=v;newExam();});
+$("bNew").addEventListener("click",newExam);
+$("bPrev").addEventListener("click",function(){
+  if(!S.hist.length)return; var o=parseCode(S.hist.pop()); if(o){setSeg("segLevel",String(o.level));show(o);} $("bPrev").disabled=S.hist.length===0;
+});
+function openCode(){
+  var o=parseCode($("codeIn").value);
+  if(!o){$("codeMsg").textContent="Mã không đúng. Ví dụ: 2D-1A2B3C";return;}
+  if(S.cur)S.hist.push(S.cur.code); setSeg("segLevel",String(o.level)); show(o); $("codeIn").value="";
+}
+$("bOpen").addEventListener("click",openCode);
+$("codeIn").addEventListener("keydown",function(e){if(e.key==="Enter")openCode();});
+$("bCopyCode").addEventListener("click",function(){
+  var s=S.cur.code,btn=$("bCopyCode");
+  function ok(v){var o=btn.textContent;btn.textContent=v?"Đã chép":"Chép không được";setTimeout(function(){btn.textContent=o;},1400);}
+  function fb(){var ta=document.createElement("textarea");ta.value=s;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();var r=false;try{r=document.execCommand("copy");}catch(e){}document.body.removeChild(ta);ok(r);}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s).then(function(){ok(true);},fb);}else fb();}catch(e){fb();}
+});
+
+$("bSubmit").addEventListener("click",function(){
+  if(S.submitted)return; var o=S.cur,right=0,ul=ULAB[o.unit];
+  o.qs.forEach(function(q,i){
+    var sel=document.querySelector('input[name="q'+i+'"]:checked'), val=sel?+sel.value:-1;
+    var ops=$("form").querySelectorAll("fieldset")[i].querySelectorAll(".op"), fb=$("fb"+i);
+    ops.forEach(function(x,j){x.querySelector("input").disabled=true;x.classList.remove("sel");if(j===q.ans)x.classList.add("ok");else if(j===val)x.classList.add("bad");});
+    fb.style.display="block";
+    var where=q.ev.length?"Căn cứ: "+ul+" "+uniq(q.ev.slice().sort(function(x,y){return x-y;})).map(function(e){return e+1;}).join(", ")+".":"Câu hỏi về ý chính: dựa vào toàn bài.";
+    if(val===q.ans){right++;fb.className="fb good";fb.textContent="Đúng. "+where;}
+    else{fb.className="fb no";fb.textContent=(val<0?"Bạn chưa chọn. ":"Chưa đúng. ")+"Đáp án: "+LET.charAt(q.ans)+". "+q.opts[q.ans]+" — "+where;}
+    q.ev.forEach(function(e){var p=$("pp"+e); if(p)p.classList.add("hl");});
+  });
+  S.submitted=true; $("bSubmit").disabled=true; stopTimer();
+  var n=o.qs.length, sc=$("score"); sc.style.display="block"; sc.textContent="";
+  sc.appendChild(h("b",null,right+"/"+n)); sc.appendChild(document.createTextNode(right===n?"Xuất sắc! Bạn đọc hiểu đúng toàn bộ.":right>=n*0.6?"Khá tốt! Xem lại các phần được tô xanh để hiểu câu sai.":"Hãy đọc lại chậm hơn, gạch chân thông tin chính rồi thử đề mới."));
+  S.log.push({r:right,n:n}); var tr=0,tn=0; S.log.forEach(function(x){tr+=x.r;tn+=x.n;});
+  var lg=$("log"); lg.textContent=""; lg.appendChild(document.createTextNode("Đã làm "));lg.appendChild(h("b",null,String(S.log.length)));lg.appendChild(document.createTextNode(" đề · đúng "));lg.appendChild(h("b",null,Math.round(tr/tn*100)+"%"));lg.appendChild(document.createTextNode(" tổng số câu."));
+  sc.scrollIntoView({behavior:"smooth",block:"center"});
+});
+
+document.addEventListener("keydown",function(e){
+  var t=e.target&&e.target.tagName; if(t==="INPUT"||t==="SELECT"||t==="TEXTAREA"||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(e.key==="n"||e.key==="N")newExam();
+});
+window.__gen=generate;
+newExam();
+})();
+</script>
+</body>
+</html>
